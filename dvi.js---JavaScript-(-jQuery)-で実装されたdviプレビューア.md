@@ -1,14 +1,15 @@
-## dvi.js とは
+## これは何？
 
-JavaScriptで実装されたdviプレビューアです。
+JavaScript (+jQuery) で実装されたdviプレビューアです。
 
 * [紹介記事](http://naoyat.hatenablog.jp/entry/2012/12/10/000000)
 * [source (github)](https://github.com/naoyat/dvi.js)
 
 ## 開発動機
 
-JavaScriptでdviプレビューアを書いてみるというネタ
-(see http://naoyat.hatenablog.jp/entry/2012/12/10/000000)
+[TeX & LaTeX Advent Calendar](http://atnd.org/events/34318) 向けのネタにと思って、数日でちょちょいと書いたものです。
+
+→ [jsdvi - JavaScriptでdviプレビューアを書いてみるというネタ](http://naoyat.hatenablog.jp/entry/2012/12/10/000000)
 
 > ブログでTeX数式を使いたい、のだけれどそこだけ画像で埋め込むと何か不自然な感じになってちょっと嫌。地の文章もTeXで書きたい。TeXでブログを書けないかな？
 > 
