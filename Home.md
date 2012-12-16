@@ -1,5 +1,5 @@
 dvi.js - JavaScriptで実装されたdviプレビューア  
-(c)2012 @naoya_t
+&copy;2012 [@naoya_t](http://twitter.com/naoya_t)
 
 * [デモ](wiki/デモ)
 * [ダウンロード](wiki/ダウンロード)
