@@ -1,14 +1,15 @@
-dvi.js -  JavaScriptで実装されたdviプレビューア
+dvi.js - An dvi previewer in JavaScript (with jQuery) 
 
-* [デモ](http://naoyat.github.com/dvi.js/)
-* [ダウンロード (github)](https://github.com/naoyat/dvi.js)
-* [簡単な使い方](簡単な使い方)
-* [機能詳細](機能詳細)
+[Japanese](ホーム)
+
+* [Demo](http://naoyat.github.com/dvi.js/)
+* [Download (github)](https://github.com/naoyat/dvi.js)
+* [Usage](Usage)
+* [Features](Features)
 * [TODO](TODO)
-* [作者およびライセンス表記](作者およびライセンス表記)
+* [Author & License](Author & License)
 * [Inside dvi.js](Inside dvi.js)
-* [誕生秘話](誕生秘話)
-* [参考文献・謝辞](参考文献・謝辞)
+* [References & Thanks](References & Thanks)
 
 ***
 
