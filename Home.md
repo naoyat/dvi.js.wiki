@@ -2,7 +2,7 @@ dvi.js - JavaScriptで実装されたdviプレビューア
 (c)2012 @naoya_t
 
 * [デモ](wiki/デモ)
-* [ダウンロード (github)](https://github.com/naoyat/dvi.js)
+* [ダウンロード](wiki/ダウンロード)
 * [簡単な使い方](wiki/簡単な使い方)
 * [機能詳細](wiki/機能詳細)
 * [ギャラリー](wiki/ギャラリー)
