@@ -12,6 +12,9 @@ dvi.js - JavaScriptで実装されたdviプレビューア
 * [参考文献・謝辞](wiki/参考文献・謝辞)
 * [作者およびライセンス表記](wiki/作者およびライセンス表記)
 
+[githubリポジトリのREADME](https://github.com/naoyat/dvi.js/blob/master/README.md)は英語ですが、
+このwikiでは（開発が落ち着くまで当面の間）日本語メインで記述していきます。
+
 ***
 
 (c)2012 @naoya_t
