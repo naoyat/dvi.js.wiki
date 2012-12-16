@@ -18,3 +18,4 @@ dvi.js - JavaScriptで実装されたdviプレビューア
 このwikiでは（開発が落ち着くまで当面の間）日本語メインで記述していきます。
 
 ***
+![counter](http://counter.hatena.ne.jp/n4_t/11)
