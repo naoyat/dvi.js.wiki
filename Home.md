@@ -1,4 +1,4 @@
-dvi.js - JavaScriptで実装されたdviプレビューア  
+dvi.js - JavaScriptで実装されたdviビューア  
 &copy;2012 [@naoya_t](http://twitter.com/naoya_t)
 
 * [デモ](wiki/デモ)
