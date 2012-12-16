@@ -2,9 +2,6 @@
 
 JavaScript (+jQuery) で実装されたdviプレビューアです。
 
-* [紹介記事](http://naoyat.hatenablog.jp/entry/2012/12/10/000000)
-* [source (github)](https://github.com/naoyat/dvi.js)
-
 ## 開発動機
 
 [TeX & LaTeX Advent Calendar](http://atnd.org/events/34318) 向けのネタにと思って、数日でちょちょいと書いたものです。
@@ -18,6 +15,10 @@ JavaScript (+jQuery) で実装されたdviプレビューアです。
 > というか今のJavaScriptとCSSならdvi出力をごにょごにょリアルタイムに変換してそのまま表示できるんじゃないか？
 > 
 > と思ってdviをブラウザ上でJavaScriptで展開してjQueryで動的に画面を組み立ててみるテストがこれ
+
+## ダウンロード
+
+* [source (github)](https://github.com/naoyat/dvi.js)
 
 ## デモ
 
