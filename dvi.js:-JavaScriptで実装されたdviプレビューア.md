@@ -1,12 +1,11 @@
-## これは何？
+## はじめに
 
-JavaScript (+jQuery) で実装されたdviプレビューアです。
-
-## 開発動機
-
+dvi.js は、
 [TeX & LaTeX Advent Calendar](http://atnd.org/events/34318) 向けのネタにと思って、数日でちょちょいと書いたものです。
 
 → [jsdvi - JavaScriptでdviプレビューアを書いてみるというネタ](http://naoyat.hatenablog.jp/entry/2012/12/10/000000)
+
+最初は jsdvi という名前だったのですが、（主に PDF.js との類推から）dvi.jsに改名することにしました。
 
 > ブログでTeX数式を使いたい、のだけれどそこだけ画像で埋め込むと何か不自然な感じになってちょっと嫌。地の文章もTeXで書きたい。TeXでブログを書けないかな？
 > 
