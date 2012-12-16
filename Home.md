@@ -1,6 +1,6 @@
 dvi.js - An dvi previewer in JavaScript (with jQuery) 
 
-[Japanese](ホーム)
+English / [Japanese](ホーム)
 
 * [Demo](http://naoyat.github.com/dvi.js/)
 * [Download (github)](https://github.com/naoyat/dvi.js)
