@@ -2,6 +2,9 @@
 
 JavaScriptで実装されたdviプレビューアです。
 
+* [紹介記事](http://naoyat.hatenablog.jp/entry/2012/12/10/000000)
+* [source (github)](https://github.com/naoyat/dvi.js)
+
 ## 開発動機
 
 JavaScriptでdviプレビューアを書いてみるというネタ
@@ -57,11 +60,12 @@ iPhoneでも綺麗に出るけど１ページ目しか見えないので、フ�
 
 ## TODO
 
-* コピペfriendlyなモードを作る → clustering modeを作った。`http://path/to/index.html?dvi=hogehoge&cluster=1`
+* [DONE] コピペfriendlyなモードを作る → clustering modeを作った。`http://path/to/index.html?dvi=hogehoge&cluster=1`
 * TFMの置き場を考える（現状１ディレクトリにひとまとめ）→ webフォントが用意できているTFMをJS化した
 * システムフォントのメトリクスとの誤差を考慮 →Macでは見れているがWindows、Linuxでどうなのか
-* dvi.min.js 的な物を作る →作った
-* 英語の紹介ページを作る →とりあえずgithubは英語化
+* [DONE] dvi.min.js 的な物を作る →作った
+* [DONE] 英語の紹介ページを作る →とりあえずgithubのREADME.mdは英語化
+* [DONE] 画像を埋め込みたい →dvipdfmパッケージを用いた画像埋め込みに対応
 
 ## 謝辞
 
