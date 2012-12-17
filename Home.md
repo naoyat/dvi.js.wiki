@@ -7,10 +7,9 @@ dvi.js - JavaScriptで実装されたdviビューア
 * [ギャラリー](wiki/ギャラリー)
 * [更新情報](wiki/更新情報)
 * [TODO](wiki/TODO)
-* [Inside dvi.js](wiki/Inside dvi.js)
-* [誕生秘話](wiki/誕生秘話)
 * [参考文献・謝辞](wiki/参考文献・謝辞)
 * [作者およびライセンス表記](wiki/作者およびライセンス表記)
+* [開発メモ](wiki/開発メモ)
 
 ***
 
